@@ -1,5 +1,8 @@
 pandas
 numpy
 seaborn
-
+python-dotenv
+psycopg[binary]
+SQLAlchemy
+scikit-learn
 -e .
