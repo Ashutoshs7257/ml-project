@@ -24,7 +24,7 @@ class DataIngestion:
     def initiate_data_ingestion(self):
         try:
             # Reading data from PostgreSQL
-            df = read_sql_data()
+            df = pd.read_csv(os.path.join("notebook","data","raw.csv"))
             logging.info("Reading from PostgreSQL database")
 
             # Creating artifact directory

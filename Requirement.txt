@@ -5,4 +5,9 @@ python-dotenv
 psycopg[binary]
 SQLAlchemy
 scikit-learn
+catboost
+xgboost
+Flask
+dill
+mlflow
 -e .
